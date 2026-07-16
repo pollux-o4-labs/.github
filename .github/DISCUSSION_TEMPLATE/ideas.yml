@@ -1,0 +1,40 @@
+# 파일명(ideas) = Ideas 카테고리 슬러그. 카테고리 슬러그가 다르면 파일명을 맞춰야 함.
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        아이디어 감사합니다. 확정된 작업이 아니라 논의용이라면 이슈 대신 여기가 맞습니다.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: 어떤 문제 · 기회인가요?
+      description: 배경과 동기를 적어주세요.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 제안하는 방향
+      description: 떠오른 해결책이나 접근을 자유롭게 적어주세요.
+    validations:
+      required: true
+
+  - type: textarea
+    id: benefit
+    attributes:
+      label: 기대 효과
+      description: 이게 되면 무엇이 좋아지나요?
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 확인
+      options:
+        - label: 유사한 아이디어가 이미 논의되지 않았는지 확인했습니다.
+          required: true
