@@ -1,0 +1,40 @@
+# 파일명(q-a) = Q&A 카테고리 슬러그. 카테고리 슬러그가 다르면 파일명을 맞춰야 함.
+title: "[Q&A] "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        질문 전에 [기존 토론](../discussions)과 이슈에 같은 내용이 없는지 검색해 주세요.
+
+  - type: textarea
+    id: question
+    attributes:
+      label: 무엇이 궁금한가요?
+      description: 하려는 것과 막힌 지점을 구체적으로 적어주세요.
+    validations:
+      required: true
+
+  - type: textarea
+    id: tried
+    attributes:
+      label: 시도해 본 것
+      description: 이미 찾아보거나 시도한 방법이 있다면 적어주세요.
+    validations:
+      required: false
+
+  - type: input
+    id: context
+    attributes:
+      label: 버전 · 환경
+      description: 관련 버전, OS, 링크 등.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 확인
+      options:
+        - label: 기존 토론·이슈에 같은 질문이 없는지 검색했습니다.
+          required: true

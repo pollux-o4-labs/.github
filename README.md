@@ -14,6 +14,11 @@
 | `.github/ISSUE_TEMPLATE/bug_report.yml` | 버그 리포트 폼 |
 | `.github/ISSUE_TEMPLATE/feature_request.yml` | 기능 요청 폼 |
 | `.github/pull_request_template.md` | PR 기본 템플릿 |
+| `.github/DISCUSSION_TEMPLATE/q-a.yml` | Q&A 토론 폼 |
+| `.github/DISCUSSION_TEMPLATE/ideas.yml` | Ideas 토론 폼 |
+
+> discussion 폼은 **파일명 = 카테고리 슬러그**로 바인딩됩니다(`q-a` → Q&A, `ideas` → Ideas).
+> 소스 레포의 카테고리 슬러그가 다르면 파일명을 맞춰야 적용됩니다.
 
 ## 적용 확인
 
