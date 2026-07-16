@@ -1,0 +1,12 @@
+# Issue 선택 화면(issue chooser) 설정
+# 참고: https://docs.github.com/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository
+
+# 빈 이슈를 막아 항상 템플릿을 거치게 한다(funnel).
+# ⚠️ 아래 Discussions 링크를 쓰려면 org Discussions 를 켜야 함.
+#    안 켤 거면 blank_issues_enabled 를 true 로 두거나 contact_links 를 지운다.
+blank_issues_enabled: false
+
+contact_links:
+  - name: 💬 질문 · 일반 논의
+    url: https://github.com/orgs/pollux-o4-labs/discussions
+    about: 버그·기능 요청이 아닌 질문이나 아이디어는 Discussions 에서 나눠주세요.
